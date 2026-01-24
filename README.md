@@ -1,6 +1,6 @@
 # 宇宙生命动态系统“源代码” / Cosmic Life Dynamic System "Source Code"
 **仓库地址 (Repository):** https://github.com/aremit/-The-Great-Flow-of-Yi-Dao-Cosmic-Life-Dynamic-System/`
-
+ITP​ 是本理论框架的开发项目标识，其理念是 Integrated Theoretical-Philosophical Framework，致力于构建连接理论与哲学、东方与西方的综合性认知体系。ITP-CLDS(Integrated Theoretical-Philosophical Cosmic Life Dynamic Systems)理论与哲学整合的宇宙生命动态系统
 [中文] | [English]
 
 ## 📖 摘要 / Abstract
